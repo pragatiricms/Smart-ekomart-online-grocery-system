@@ -1,45 +1,95 @@
 .products-table {
-  background-color: white;
-  margin: auto;
-  width: 90%;
-  border-radius: 0.5rem;
-  overflow: auto !important;
-  margin-top: 1rem;
+  background: var(--card-bg);
+  width: 92%;
+  margin: 2rem auto;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(109, 40, 217, 0.08);
+  border: 1px solid rgba(109, 40, 217, 0.08);
 }
+
 .products-table table {
   width: 100%;
   text-align: center;
-  overflow: auto !important;
-  padding: 0.5rem;
+  border-collapse: collapse;
 }
+
+/* Table Header */
 .products-table table thead {
-  background-color: var(--bs-warning);
-  font-size: 1.9rem;
-  padding: 1rem;
-  color: var(--bs-white);
+  background: linear-gradient(
+    135deg,
+    var(--primary),
+    var(--secondary)
+  );
+  color: white;
+  font-size: 1.7rem;
 }
 
 .products-table table th {
-  padding: 1rem;
+  padding: 1.8rem 1rem;
+  font-weight: 600;
 }
 
+/* Table Body */
 .products-table table tbody {
   font-size: 1.5rem;
-  background-color: var(--bs-gray-100);
+  background: white;
+}
+
+.products-table table tbody tr {
+  border-bottom: 1px solid #eef2ff;
+  transition: 0.3s;
+}
+
+.products-table table tbody tr:hover {
+  background: #f8fafc;
 }
 
 .products-table table tbody td {
-  padding: 1rem;
+  padding: 1.5rem 1rem;
+  color: var(--dark);
 }
 
-.products-table table tbody td a {
-  color: var(--bs-success);
-}
-.admin-delete-products-icon {
-  color: var(--bs-danger);
-  cursor: pointer;
-}
+/* Product Image */
 .products-table table tbody td img {
-  width: 9rem;
-  height: 9rem;
+  width: 8rem;
+  height: 8rem;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 2px solid #eef2ff;
+}
+
+/* Edit Link */
+.products-table table tbody td a {
+  color: var(--success);
+  font-weight: 600;
+}
+
+.products-table table tbody td a:hover {
+  color: var(--primary);
+}
+
+/* Delete Icon */
+.admin-delete-products-icon {
+  color: #ef4444;
+  cursor: pointer;
+  font-size: 2rem;
+  transition: 0.3s;
+}
+
+.admin-delete-products-icon:hover {
+  transform: scale(1.2);
+  color: #dc2626;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .products-table {
+    width: 98%;
+    overflow-x: auto;
+  }
+
+  .products-table table {
+    min-width: 800px;
+  }
 }

@@ -1,113 +1,264 @@
 .footer {
-  background-color: #fff;
+  background: linear-gradient(
+    135deg,
+    #ffffff,
+    #f8fafc,
+    #eef2ff
+  );
+
+  padding: 5rem 8%;
+  margin-top: 5rem;
 }
 
 .footer .box-container {
-  border: 0px solid red;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(26rem, 1fr));
-  gap: 1.5rem;
+  gap: 3rem;
 }
 
+/* Heading */
+
 .footer .box-container .box h3 {
-  font-size: 2.5rem;
-  color: var(--black);
-  font-weight: bolder;
-  padding: 1rem 0;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 1rem;
 }
 
 .footer .box-container .box h3 i {
-  color: var(--green);
+  color: var(--secondary);
+  margin-right: 0.5rem;
 }
+
+/* Paragraph */
+
+.footer .box-container .box p {
+  font-size: 1.6rem;
+  line-height: 1.9;
+  color: var(--text);
+}
+
+/* Links */
 
 .footer .box-container .box .links {
   display: block;
-  font-size: 1.5rem;
-  color: var(--light-color);
   padding: 1rem 0;
+
+  font-size: 1.6rem;
+
+  color: var(--text);
+
+  transition: all 0.3s ease;
 }
 
 .footer .box-container .box .links i {
-  color: var(--green);
-  padding: 0.5rem;
+  color: var(--secondary);
+  margin-right: 0.8rem;
+}
+
+.footer .box-container .box .links:hover {
+  color: var(--accent);
+  padding-left: 1rem;
 }
 
 .footer .box-container .box .links:hover i {
-  padding-right: 2rem;
+  color: var(--accent);
 }
 
-.footer .box-container .box p {
-  font-size: 1.5rem;
-  color: var(--light-color);
-  line-height: 1.8;
-  padding: 1rem 0;
-}
+/* Social Icons */
 
 .share {
   display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
 }
 
 .footer .box-container .box .share a {
-  height: 4rem;
-  width: 4rem;
-  line-height: 4rem;
-  border-radius: 0.5rem;
-  font-size: 2rem;
-  color: var(--black);
-  margin-left: 0.2rem;
-  background-color: #eee;
-  text-align: center;
+  width: 4.5rem;
+  height: 4.5rem;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 12px;
+
+  background: white;
+
+  color: var(--dark);
+
+  font-size: 1.9rem;
+
+  box-shadow:
+    0 4px 15px rgba(0, 0, 0, 0.08);
+
+  transition: all 0.3s ease;
 }
 
 .footer .box-container .box .share a:hover {
-  background-color: var(--green);
-  color: #fff;
+  transform: translateY(-4px);
+
+  background: linear-gradient(
+    135deg,
+    var(--secondary),
+    var(--accent)
+  );
+
+  color: white;
 }
 
+/* WhatsApp Input */
+
 .footer .box-container .box .whats-message {
-  padding: 1rem;
-  border-radius: 0.5rem;
-  background: #eee;
-  font-size: 1.6rem;
-  text-transform: none;
-  color: var(---black);
+  width: 100%;
+
+  margin-top: 1rem;
+
+  padding: 1.3rem;
+
+  border-radius: 12px;
+
+  border: 2px solid #e2e8f0;
+
+  background: white;
+
+  font-size: 1.5rem;
+
+  color: var(--dark);
+
+  transition: all 0.3s ease;
 }
+
+.footer .box-container .box .whats-message:focus {
+  border-color: var(--secondary);
+
+  box-shadow:
+    0 0 0 4px rgba(139, 92, 246, 0.15);
+}
+
+/* Send Button */
+
 .footer .box-container .box .sendMsgBtn {
-  background-color: red;
-  padding: 1rem;
-  font-size: 1.6rem;
-  color: #fff;
-  margin-left: -3rem;
+  margin-top: 1rem;
+
+  padding: 1.2rem 2rem;
+
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    var(--secondary),
+    var(--accent)
+  );
+
+  color: white;
+
+  font-size: 1.5rem;
+
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition: all 0.3s ease;
 }
 
 .footer .box-container .box .sendMsgBtn:hover {
-  background-color: var(--green);
-}
-.footer .box-container .box .payment-img {
-  margin-top: 2rem;
-  height: 6rem;
-  padding: 1.2rem;
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 10px 25px rgba(139, 92, 246, 0.3);
 }
 
-.footer .credit {
-  text-align: center;
+/* Payment Image */
+
+.footer .box-container .box .payment-img {
   margin-top: 2rem;
-  padding: 1rem;
-  font-size: 2rem;
-  color: var(--black);
-  border-top: 2px solid var(--light-color);
+
+  height: 5rem;
+
+  object-fit: contain;
+
+  filter: drop-shadow(
+    0 5px 10px rgba(0, 0, 0, 0.08)
+  );
+}
+
+/* Credit Section */
+
+.footer .credit {
+  margin-top: 4rem;
+  padding-top: 2rem;
+
+  text-align: center;
+
+  font-size: 1.8rem;
+
+  color: var(--text);
+
+  border-top: 1px solid #dbeafe;
 }
 
 .footer .credit span {
-  color: var(--green);
+  font-weight: 700;
+
+  background: linear-gradient(
+    135deg,
+    var(--secondary),
+    var(--accent)
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Box Cards */
+
+.footer .box-container .box {
+  background: rgba(255,255,255,0.7);
+
+  backdrop-filter: blur(10px);
+
+  padding: 2rem;
+
+  border-radius: 20px;
+
+  border: 1px solid rgba(255,255,255,0.3);
+
+  box-shadow:
+    0 8px 25px rgba(0,0,0,0.05);
+
+  transition: all 0.3s ease;
+}
+
+.footer .box-container .box:hover {
+  transform: translateY(-5px);
+
+  box-shadow:
+    0 15px 35px rgba(0,0,0,0.08);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 4rem 2rem;
+  }
+
+  .footer .box-container {
+    gap: 2rem;
+  }
 }
 
 @media (max-width: 450px) {
   .footer {
     text-align: center;
   }
+
   .share {
-    display: flex;
     justify-content: center;
+  }
+
+  .footer .box-container .box {
+    padding: 1.8rem;
   }
 }

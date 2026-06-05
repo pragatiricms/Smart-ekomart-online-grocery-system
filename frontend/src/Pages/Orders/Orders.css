@@ -1,12 +1,13 @@
 .orders-container {
   margin-top: 12rem;
-  height: 100%;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #f8fafc, #ecfdf5);
+  padding-bottom: 5rem;
 }
 
 .orders-box {
-  padding: 3rem;
   width: 100%;
-  margin: auto;
+  padding: 3rem;
 }
 
 .orders-toggle-cart {
@@ -17,99 +18,169 @@
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  margin-bottom: 2.5rem;
-  padding-bottom: 2rem;
+  gap: 2rem;
 }
+
 .orders-cart-item-box {
   display: flex;
-  place-items: center;
-  padding: 2rem;
-  justify-content: space-around;
-  margin: 0.8rem;
+  align-items: center;
+  justify-content: space-between;
+
   width: 43rem;
-  border-radius: 0.5rem;
-  background-color: white;
-  box-shadow: rgba(17, 17, 26, 0.1) 0px 1px 0px;
+  padding: 2rem;
+
+  background: #ffffff;
+  border-radius: 18px;
+
+  border: 1px solid rgba(16, 185, 129, 0.15);
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+
+  transition: all 0.3s ease;
 }
+
 .orders-cart-item-box:hover {
-  transform: scale(1.1);
+  transform: translateY(-6px);
+
+  box-shadow:
+    0 12px 30px rgba(16, 185, 129, 0.15),
+    0 5px 15px rgba(0, 0, 0, 0.08);
+
   cursor: pointer;
-  box-shadow: rgba(17, 17, 26, 0.1) 0px 8px 24px,
-    rgba(17, 17, 26, 0.1) 0px 16px 56px, rgba(17, 17, 26, 0.1) 0px 24px 80px;
 }
+
 .orders-cart-item-box img {
   width: 10rem;
-  /* outline: 1px solid gainsboro; */
+  height: 10rem;
+  object-fit: cover;
+
+  border-radius: 12px;
+  padding: 0.5rem;
+  background: #f8fafc;
 }
 
 .orders-cart-item-box h2 {
   font-size: 2rem;
+  color: #0f172a;
+  font-weight: 700;
 }
+
 .orders-cart-item-box h4 {
-  font-size: 1.3rem;
+  font-size: 1.4rem;
+  color: #64748b;
   margin-top: 0.8rem;
-  color: var(--light-color);
+  line-height: 1.6;
 }
 
 .orders-cart-item-box h3 {
-  font-size: 1.9rem;
-  font-weight: bolder;
-  color: var(--green);
+  font-size: 2rem;
+  font-weight: 700;
+  color: #10b981;
   text-align: right;
 }
 
 .orders-total-cart-price h2 {
   text-align: left;
+  color: #0f172a;
 }
+
 .orders-total-cart-price h2:last-of-type {
-  font-weight: bolder;
-  color: var(--green);
+  color: #10b981;
+  font-weight: 700;
 }
+
 .not-place-order {
-  color: var(--black) !important;
+  color: #0f172a !important;
+  text-align: center;
+  font-size: 2rem;
 }
+
 .order-date {
-  font-size: 1.2rem;
+  font-size: 1.3rem;
+  color: #64748b;
   margin-left: 2rem;
-  color: var(--black);
 }
+
 .get-order-link {
-  color: var(--black);
-}
-.shipped-order-count {
-  color: red !important;
-}
-.delivered-order-count {
-  color: green !important;
-}
-.order-processing-status {
-  color: brown !important;
-}
-.order-shipping-status {
-  color: red !important;
-}
-.order-delivery-status {
-  color: green !important;
+  color: #0f172a;
+  text-decoration: none;
+  font-weight: 600;
 }
 
 .get-order-link:hover {
-  color: var(--bs-danger);
+  color: #10b981;
 }
-@media (max-width: 450px) {
+
+/* Status Badges */
+
+.shipped-order-count {
+  color: #f59e0b !important;
+  font-weight: 700;
+}
+
+.delivered-order-count {
+  color: #10b981 !important;
+  font-weight: 700;
+}
+
+.order-processing-status {
+  color: #6366f1 !important;
+  font-weight: 700;
+}
+
+.order-shipping-status {
+  color: #f59e0b !important;
+  font-weight: 700;
+}
+
+.order-delivery-status {
+  color: #10b981 !important;
+  font-weight: 700;
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
   .orders-box {
-    width: 100%;
+    padding: 2rem;
   }
+
   .orders-cart-item-box {
     width: 100%;
   }
+}
+
+@media (max-width: 450px) {
+  .orders-container {
+    margin-top: 10rem;
+  }
+
+  .orders-box {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .orders-cart-item-box {
+    width: 100%;
+    padding: 1.5rem;
+  }
+
   .orders-cart-item-box img {
     width: 8rem;
+    height: 8rem;
   }
+
+  .orders-cart-item-box h2 {
+    font-size: 1.8rem;
+  }
+
   .orders-cart-item-box h3 {
     font-size: 1.8rem;
-    margin-top: 0.8rem;
-    font-weight: bolder;
-    color: var(--green);
-    text-align: right;
+  }
+
+  .order-date {
+    margin-left: 0;
+    display: block;
+    margin-top: 0.5rem;
   }
 }

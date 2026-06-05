@@ -44,7 +44,7 @@ const Footer = () => {
                 {/* <Link to="">
                   <i>{<TiSocialTwitter />}</i>
                 </Link> */}
-                <a href="https://in.linkedin.com/in/pradip-khamkar-9a5b88259?trk=people-guest_people_search-card">
+                <a href="https://www.linkedin.com/in/pragati-nahak-26a6352a1/?trk=people-guest_people_search-card">
                   <i>{<TiSocialLinkedin />}</i>
                 </a>
               </div>
@@ -58,21 +58,21 @@ const Footer = () => {
                 <i>
                   <MdPhoneForwarded />
                 </i>
-                +91 7350403908
+                +91 7815051298
               </Link>
 
-              <a href="mailto:khamkarpradip20@gmail.com" className="links">
+              <a href="mailto:pragati.nahak8658@gmail.com" className="links">
                 <i>
                   <MdOutlineMarkEmailRead />
                 </i>
-                khamkarpradip20@gmail.com
+                pragati.nahak8658@gmail.com
               </a>
 
               <Link className="links">
                 <i>
                   <RiMapPin2Line />
                 </i>
-                Pune , India -413728
+                Bhubaneswar, India -751016
               </Link>
             </div>
 
@@ -126,7 +126,7 @@ const Footer = () => {
             </div>
           </div>
           <div className="credit">
-            Created By <span>Pradip Khamkar </span> | All Right Reserved
+            Created By <span>Pragati Nahak & Suchismita Senapati</span> | All Right Reserved
           </div>
         </section>
       </footer>

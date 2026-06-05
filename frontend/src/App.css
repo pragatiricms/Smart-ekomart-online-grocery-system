@@ -1,45 +1,220 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,500;1,600;1,700;1,800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
 
 :root {
-  --green: green;
-  --black: #130f40;
-  --light-color: #666;
-  --outline: 0.1em solid rgba(0, 0, 0.1);
+  /* Brand Colors */
+  --primary: #6d28d9;
+  --primary-light: #8b5cf6;
+  --secondary: #ec4899;
+
+  /* Compatibility with old files */
+  --green: #8b5cf6;
+
+  /* Status Colors */
+  --success: #10b981;
+  --warning: #f59e0b;
+  --danger: #ef4444;
+
+  /* Text */
+  --black: #0f172a;
+  --dark: #1e293b;
+  --light-color: #64748b;
+
+  /* Background */
+  --bg: #f8fafc;
+  --card-bg: #ffffff;
+
+  /* Border */
+  --outline: 1px solid rgba(15, 23, 42, 0.08);
+
+  /* Shadow */
+  --shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(
+    135deg,
+    #6d28d9 0%,
+    #8b5cf6 50%,
+    #ec4899 100%
+  );
+
+  --gradient-bg: linear-gradient(
+    135deg,
+    #f8fafc 0%,
+    #eef2ff 50%,
+    #ffffff 100%
+  );
 }
+
+/* Reset */
 * {
-  font-family: "Poppins", sans-serif;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  outline: none;
-  border: none;
-  transition: all 0.3s linear;
+  font-family: "Poppins", sans-serif;
 }
 
 html {
-  font-size: 55.5%;
+  font-size: 62.5%;
   overflow-x: hidden;
   scroll-behavior: smooth;
-  scroll-padding-top: 7rem;
+  scroll-padding-top: 8rem;
 }
 
 body {
-  background-color: #eee;
+  background: var(--gradient-bg);
+  color: var(--black);
   min-height: 100vh;
+  overflow-x: hidden;
 }
 
 a {
   text-decoration: none;
+  color: inherit;
 }
 
-/* Chrome, Safari, Edge, Opera */
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+  outline: none;
+}
+
+/* Selection */
+
+::selection {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* Scrollbar */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e5e7eb;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-light);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
+
+/* Form Focus */
+
+input:focus,
+textarea:focus,
+select:focus {
+  box-shadow: 0 0 0 4px rgba(139, 92, 246, 0.15);
+}
+
+/* Common Card */
+
+.card,
+.box {
+  background: var(--card-bg);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+/* Common Button */
+
+.btn {
+  background: var(--gradient-primary);
+  color: white;
+  border-radius: 12px;
+  padding: 1.2rem 2.4rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+  display: inline-block;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(109, 40, 217, 0.25);
+}
+
+/* Remove Number Input Arrows */
+
 input::-webkit-outer-spin-button,
 input::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
 
-/* Firefox */
 input[type="number"] {
   -moz-appearance: textfield;
+}
+
+/* Sections */
+
+section {
+  padding: 4rem 8%;
+}
+
+/* Headings */
+
+.Heading {
+  text-align: center;
+  font-size: 4rem;
+  font-weight: 700;
+  margin-bottom: 4rem;
+  color: var(--black);
+}
+
+.Heading span {
+  color: var(--primary);
+}
+
+/* Responsive */
+
+@media (max-width: 991px) {
+  html {
+    font-size: 58%;
+  }
+
+  section {
+    padding: 3rem 5%;
+  }
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 55%;
+  }
+
+  section {
+    padding: 3rem 4%;
+  }
+}
+
+@media (max-width: 450px) {
+  html {
+    font-size: 50%;
+  }
+
+  .Heading {
+    font-size: 3rem;
+  }
+
+  section {
+    padding: 2rem;
+  }
 }

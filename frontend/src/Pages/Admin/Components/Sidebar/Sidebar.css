@@ -1,68 +1,159 @@
 .sidebar-container {
-  background-color: var(--bs-white);
+  position: fixed;
   width: 30rem;
   height: 100vh;
-  position: fixed;
-  margin-top: 2rem;
+
+  background: #ffffff;
+
+  border-right: 1px solid rgba(139, 92, 246, 0.12);
+
+  box-shadow:
+    4px 0 25px rgba(15, 23, 42, 0.05);
+
+  padding-top: 2rem;
+  z-index: 100;
 }
 
 .sidebar-container ul {
   margin-top: 8rem;
+  padding: 0 1rem;
 }
 
 .sidebar-container ul li {
-  color: var(--black);
-  padding: 2rem;
-  margin-bottom: 2rem;
-  font-size: 2.1rem;
-  margin-top: 5rem;
   display: flex;
-  place-items: center;
+  align-items: center;
+
+  padding: 1.5rem 2rem;
+  margin-bottom: 1rem;
+
+  font-size: 1.8rem;
+  font-weight: 500;
+
+  color: #475569;
+
+  border-radius: 14px;
   cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.sidebar-container ul li:hover {
+  background: linear-gradient(
+    135deg,
+    #7c3aed,
+    #8b5cf6
+  );
+
+  color: #ffffff;
+
+  transform: translateX(5px);
 }
 
 .sidebar-container ul li i {
-  line-height: 1rem;
-  font-size: 2.1rem;
-  margin-right: 0.5rem;
-}
-.sub-products-section {
-  background-color: brown;
-  position: absolute;
-  color: var(--black);
-  padding: 0rem;
-  margin-bottom: 0rem;
-  font-size: 2.1rem;
-  display: block;
-  cursor: pointer;
-}
-.sub-products-section li {
-  color: var(--black);
-  padding: 0rem;
-  margin-bottom: 0rem;
-  font-size: 2.1rem;
-  margin-top: 0rem;
-  display: block;
-  place-items: center;
-  cursor: pointer;
+  font-size: 2rem;
+  margin-right: 1.2rem;
 }
 
-/* Media Queries */
-@media (max-width: 991px) {
+/* Active Menu */
+
+.sidebar-container ul li.active {
+  background: linear-gradient(
+    135deg,
+    #7c3aed,
+    #8b5cf6
+  );
+
+  color: #ffffff;
+
+  box-shadow:
+    0 10px 25px rgba(124, 58, 237, 0.25);
 }
+
+/* Sub Products */
+
+.sub-products-section {
+  background: #f8fafc;
+
+  border-left: 3px solid #8b5cf6;
+
+  margin-left: 2rem;
+  margin-top: 0.5rem;
+
+  border-radius: 12px;
+
+  overflow: hidden;
+}
+
+.sub-products-section li {
+  display: block;
+
+  padding: 1.2rem 2rem;
+
+  margin: 0;
+
+  font-size: 1.6rem;
+
+  color: #64748b;
+
+  transition: all 0.3s ease;
+}
+
+.sub-products-section li:hover {
+  background: #ede9fe;
+  color: #7c3aed;
+  padding-left: 2.5rem;
+}
+
+/* Scrollbar */
+
+.sidebar-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.sidebar-container::-webkit-scrollbar-thumb {
+  background: #c4b5fd;
+  border-radius: 20px;
+}
+
+/* Tablet */
+
+@media (max-width: 991px) {
+  .sidebar-container {
+    width: 26rem;
+  }
+}
+
+/* Mobile */
 
 @media (max-width: 768px) {
+  .sidebar-container {
+    width: 100%;
+    height: auto;
+    position: relative;
+    margin-top: 7rem;
+
+    border-right: none;
+    box-shadow: none;
+  }
+
+  .sidebar-container ul {
+    margin-top: 1rem;
+  }
 }
 
 @media (max-width: 450px) {
   .sidebar-container {
-    width: 99%;
-    height: 100%;
-    position: relative;
-    margin: auto;
-    margin-top: 8.9rem;
+    width: 100%;
+    margin-top: 7rem;
+    padding-bottom: 2rem;
   }
-  .sidebar-container ul {
-    margin-top: 0rem;
+
+  .sidebar-container ul li {
+    font-size: 1.6rem;
+    padding: 1.3rem 1.5rem;
+  }
+
+  .sub-products-section li {
+    font-size: 1.4rem;
   }
 }

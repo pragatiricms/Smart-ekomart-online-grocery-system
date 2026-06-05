@@ -1,50 +1,97 @@
 .add-product-form-box {
-  background-color: rgba(243, 243, 243, 0.222);
-  width: 60%;
-  margin: auto;
-  margin-top: 1rem;
-  border-radius: 0.5rem;
-  margin-bottom: 10rem;
+  width: 65%;
+  margin: 2rem auto 8rem;
+
+  background: #ffffff;
+  border-radius: 24px;
+
+  border: 1px solid rgba(139, 92, 246, 0.12);
+
+  box-shadow:
+    0 10px 30px rgba(15, 23, 42, 0.08),
+    0 4px 10px rgba(15, 23, 42, 0.04);
+
+  overflow: hidden;
 }
 
 .add-product-form-box form {
   display: flex;
   flex-direction: column;
   text-align: center;
-  padding-top: 5rem;
-  padding-bottom: 2rem;
+
+  padding: 4rem 3rem;
 }
+
+/* Inputs */
 
 .add-product-form-box form div input[type="text"],
-[type="number"],
-[type="file"] {
+.add-product-form-box form div input[type="number"],
+.add-product-form-box form div input[type="file"] {
+  width: 60%;
+
+  padding: 1.2rem 1.5rem;
   margin-bottom: 2rem;
-  width: 50%;
-  padding: 1rem;
-  font-size: 1.8rem;
-  background-color: rgba(255, 255, 255, 0.836);
-  color: var(--black);
+
+  font-size: 1.6rem;
+
+  background: #f8fafc;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+
+  color: #1e293b;
+
+  outline: none;
 }
+
+.add-product-form-box form div input:focus {
+  border-color: #8b5cf6;
+
+  box-shadow:
+    0 0 0 4px rgba(139, 92, 246, 0.12);
+}
+
+/* File Upload */
 
 .add-product-form-box form div input::file-selector-button {
-  background: none;
-  width: 102%;
+  background: linear-gradient(
+    135deg,
+    #7c3aed,
+    #8b5cf6
+  );
+
+  color: white;
+
   border: none;
+  border-radius: 8px;
+
+  padding: 0.8rem 1.4rem;
+  margin-right: 1rem;
+
   cursor: pointer;
 }
+
+/* Helper Text */
+
 .add-product-form-box form span {
-  padding: 0.5rem;
   display: inline-block;
+
   margin-bottom: 1.5rem;
-  color: var(--bs-warning);
-  font-size: 1.7rem;
+
+  color: #8b5cf6;
+
+  font-size: 1.6rem;
+  font-weight: 500;
 }
 
+/* Weight Section */
+
 .add-product-form-box form .product-weight {
-  font-size: 1.7rem;
-  width: 40.5%;
+  width: 50%;
+
   margin: auto;
-  margin-bottom: 2.3rem;
+  margin-bottom: 2.5rem;
+
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -54,97 +101,182 @@
   display: flex;
   align-items: center;
 }
+
 .add-product-form-box form .weight-check label {
-  margin-top: 0.6rem;
-  width: 6.7rem;
-  color: black;
+  width: 7rem;
+
+  color: #334155;
+  font-size: 1.5rem;
+
+  margin-left: 0.6rem;
 }
+
+/* Custom Checkbox */
 
 .add-product-form-box form div input[type="checkbox"] {
   appearance: none;
   -webkit-appearance: none;
-  height: 2.1rem;
-  width: 2.1rem;
-  background-color: var(--bs-primary);
-  border-radius: 0.5rem;
+
+  width: 2.2rem;
+  height: 2.2rem;
+
+  border-radius: 6px;
+
+  border: 2px solid #8b5cf6;
+
   cursor: pointer;
-  margin-top: 1rem;
-  text-align: center;
-}
-.add-product-form-box form div input[type="checkbox"]::after {
-  content: "✔️";
-  color: var(--bs-dark);
-  display: none;
-}
-.add-product-form-box form div input[type="checkbox"]:hover {
-  background-color: var(--bs-danger);
+
+  position: relative;
 }
 
 .add-product-form-box form div input[type="checkbox"]:checked {
-  background-color: var(--bs-success);
+  background: #8b5cf6;
 }
 
 .add-product-form-box form div input[type="checkbox"]:checked::after {
-  display: block;
+  content: "✓";
+
+  color: white;
+
+  position: absolute;
+  left: 4px;
+  top: -1px;
+
+  font-size: 1.4rem;
+  font-weight: bold;
 }
+
+/* Preview */
 
 .product-preview {
-  margin-bottom: -2rem;
-}
-.product-preview img {
-  width: 10rem;
-  height: 10rem;
   margin-bottom: 1rem;
-  border-radius: 0.5rem;
 }
+
+.product-preview img {
+  width: 12rem;
+  height: 12rem;
+
+  object-fit: cover;
+
+  border-radius: 14px;
+
+  border: 3px solid #ede9fe;
+
+  box-shadow:
+    0 10px 25px rgba(139, 92, 246, 0.15);
+}
+
+/* Category Select */
 
 .product-category select {
-  padding: 1rem;
+  width: 60%;
+
+  padding: 1.2rem;
+
+  border-radius: 12px;
+
+  border: 1px solid #e2e8f0;
+
+  background: #f8fafc;
+
+  font-size: 1.6rem;
 }
+
+/* Error Message */
+
 .upload-error {
-  background-color: brown;
-  margin: auto;
-  margin-bottom: 1.4rem;
+  width: 60%;
+
+  margin: 1rem auto;
+
   padding: 1rem;
-  width: 50%;
-  font-size: 0.8rem;
-  margin-top: 1rem;
-  color: #fff;
+
+  border-radius: 10px;
+
+  background: #fef2f2;
+
+  color: #dc2626;
+
+  font-size: 1.4rem;
+
+  border: 1px solid #fecaca;
 }
+
+/* Submit Button */
 
 .add-product-form-btn button {
-  background-color: var(--green);
-  font-size: 2rem;
-  padding: 0.8rem;
-  color: #fff;
-  border-radius: 0.2rem;
+  padding: 1.2rem 2.5rem;
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #7c3aed,
+    #8b5cf6
+  );
+
+  color: white;
+
+  font-size: 1.8rem;
+  font-weight: 600;
+
   cursor: pointer;
-  margin-top: 1rem;
+
+  box-shadow:
+    0 10px 25px rgba(124, 58, 237, 0.25);
+
+  transition: all 0.3s ease;
 }
 
-/* Media Queries */
+.add-product-form-btn button:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 15px 30px rgba(124, 58, 237, 0.35);
+}
+
+/* Tablet */
+
 @media (max-width: 991px) {
-}
-
-@media (max-width: 768px) {
-}
-
-@media (max-width: 450px) {
   .add-product-form-box {
-    width: 100%;
-    background-color: var(--bs-dark);
+    width: 85%;
   }
+
   .add-product-form-box form div input[type="text"],
-  [type="number"],
-  [type="file"] {
-    margin-bottom: 2rem;
+  .add-product-form-box form div input[type="number"],
+  .add-product-form-box form div input[type="file"],
+  .product-category select {
     width: 80%;
   }
 
   .add-product-form-box form .product-weight {
-    width: 64%;
+    width: 80%;
   }
-  .products-table {
-    width: 99%;
+}
+
+/* Mobile */
+
+@media (max-width: 450px) {
+  .add-product-form-box {
+    width: 95%;
+    margin-top: 1rem;
+  }
+
+  .add-product-form-box form {
+    padding: 2rem 1rem;
+  }
+
+  .add-product-form-box form div input[type="text"],
+  .add-product-form-box form div input[type="number"],
+  .add-product-form-box form div input[type="file"],
+  .product-category select {
+    width: 95%;
+  }
+
+  .add-product-form-box form .product-weight {
+    width: 95%;
+    gap: 1rem;
+    justify-content: center;
   }
 }
